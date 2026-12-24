@@ -1,0 +1,5 @@
+# The same line endings for everyone; Windows batch files keep CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.ico binary

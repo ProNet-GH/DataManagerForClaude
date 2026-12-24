@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>How Data Manager for Claude works: it reads Claude's files on your PC and shows them in a browser window on an address only this PC can reach</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#6b7a99"/>
+    </marker>
+  </defs>
+  <!-- Claude's files -->
+  <rect x="10" y="60" width="230" height="130" rx="14" fill="#e8eefc" stroke="#3b6fe0" stroke-width="2"/>
+  <text x="125" y="95" text-anchor="middle" font-size="17" font-weight="600" fill="#1d2b4f">Claude's files</text>
+  <text x="125" y="122" text-anchor="middle" font-size="13" fill="#33415e">commands, memory, chats,</text>
+  <text x="125" y="141" text-anchor="middle" font-size="13" fill="#33415e">project notes, settings</text>
+  <text x="125" y="168" text-anchor="middle" font-size="12" fill="#5a6886">on this PC only</text>
+  <!-- the program -->
+  <rect x="315" y="45" width="230" height="160" rx="14" fill="#3b6fe0"/>
+  <text x="430" y="90" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">Data Manager</text>
+  <text x="430" y="111" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">for Claude</text>
+  <text x="430" y="140" text-anchor="middle" font-size="13" fill="#e8eefc">one small program</text>
+  <text x="430" y="160" text-anchor="middle" font-size="13" fill="#e8eefc">view only until you allow more</text>
+  <text x="430" y="180" text-anchor="middle" font-size="13" fill="#e8eefc">a copy before every change</text>
+  <!-- the window -->
+  <rect x="620" y="60" width="230" height="130" rx="14" fill="#e8eefc" stroke="#3b6fe0" stroke-width="2"/>
+  <text x="735" y="95" text-anchor="middle" font-size="17" font-weight="600" fill="#1d2b4f">Your browser window</text>
+  <text x="735" y="122" text-anchor="middle" font-size="13" fill="#33415e">address 127.0.0.1</text>
+  <text x="735" y="141" text-anchor="middle" font-size="13" fill="#33415e">only this PC can reach it</text>
+  <text x="735" y="168" text-anchor="middle" font-size="12" fill="#5a6886">close it and the program stops</text>
+  <!-- arrows -->
+  <line x1="245" y1="125" x2="310" y2="125" stroke="#6b7a99" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="550" y1="125" x2="615" y2="125" stroke="#6b7a99" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="277" y="112" text-anchor="middle" font-size="12" fill="#6b7a99">reads</text>
+  <text x="582" y="112" text-anchor="middle" font-size="12" fill="#6b7a99">secret key</text>
+  <!-- no internet -->
+  <text x="430" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="#6b7a99">No internet · nothing in the background · nothing starts with Windows</text>
+</svg>

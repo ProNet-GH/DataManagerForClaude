@@ -1,0 +1,20 @@
+# Built programs are published under Releases, not in the code
+dist/
+*.exe
+*.zip
+*.test
+*.out
+
+# Secrets and settings of one PC
+.env
+*.key
+*.pem
+settings.local.json
+.claude/
+*.log
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.syso

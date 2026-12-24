@@ -1,0 +1,25 @@
+name: Ask for something new
+description: An idea for a new feature or option.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of idea?
+      options:
+        - A new feature
+        - A new option
+        - Change a setting
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? (optional)
