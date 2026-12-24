@@ -8,7 +8,8 @@
 skills and commands, memory, chats, project notes and settings, in one place.**
 
 [![Latest release](https://img.shields.io/github/v/release/ProNet-GH/DataManagerForClaude?style=flat-square&label=release&color=f97316)](https://github.com/ProNet-GH/DataManagerForClaude/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ProNet-GH/DataManagerForClaude/total?style=flat-square&color=f97316)](https://github.com/ProNet-GH/DataManagerForClaude/releases)
+[![This version downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ProNet-GH/DataManagerForClaude/download-counts/latest.json&style=flat-square&color=f97316&label=this%20version%20downloads)](https://github.com/ProNet-GH/DataManagerForClaude/releases)
+[![Total downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ProNet-GH/DataManagerForClaude/download-counts/total.json&style=flat-square&color=f97316&label=total%20downloads)](https://github.com/ProNet-GH/DataManagerForClaude/releases)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-f97316?style=flat-square)](LICENSE)
 [![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-f97316?style=flat-square)](#requirements)
 
