@@ -11,7 +11,7 @@ skills and commands, memory, chats, project notes and settings, in one place.**
 [![This version downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ProNet-GH/DataManagerForClaude/download-counts/latest.json&style=flat-square&color=f97316&label=this%20version%20downloads)](https://github.com/ProNet-GH/DataManagerForClaude/releases)
 [![Total downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ProNet-GH/DataManagerForClaude/download-counts/total.json&style=flat-square&color=f97316&label=total%20downloads)](https://github.com/ProNet-GH/DataManagerForClaude/releases)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-f97316?style=flat-square)](LICENSE)
-[![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-f97316?style=flat-square)](#requirements)
+[![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-f97316?style=flat-square)](#-requirements)
 
 [**Download**](https://github.com/ProNet-GH/DataManagerForClaude/releases/latest/download/DataManagerForClaudeSetup.exe) ·
 [Report a problem](https://github.com/ProNet-GH/DataManagerForClaude/issues/new/choose)
@@ -27,11 +27,17 @@ skills and commands, memory, chats, project notes and settings, in one place.**
 
 > Not made by or connected to Anthropic. "Claude" is used only to say which files this program works with.
 
-**Contents:** [Why](#why-it-exists) · [Features](#-features) · [Screenshots](#-screenshots) · [Install](#️-install) ·
-[Quick start](#-quick-start) · [How it works](#how-it-works) · [Settings](#️-settings) ·
-[Privacy and security](#-privacy-and-security) · [Questions](#-questions) · [Build it yourself](#build-it-yourself)
+[What it is](#-what-it-is) · [Features](#-features) · [Screenshots](#-screenshots) · [Install](#%EF%B8%8F-install) ·
+[Quick start](#-quick-start) · [How it works](#-how-it-works) · [Settings](#%EF%B8%8F-settings) ·
+[Privacy and security](#-privacy-and-security) · [Requirements](#-requirements) · [Questions](#-questions) ·
+[Feedback](#-feedback) · [Project layout](#%EF%B8%8F-project-layout) · [Build and publish](#%EF%B8%8F-build-and-publish)
 
-## Why it exists
+## 💡 What it is
+
+Data Manager for Claude is a free Windows program. It shows the files Claude keeps on your PC in one window, and lets
+you search, export, import and edit them.
+
+### Why it exists
 
 Claude Code and the Claude desktop app save a lot on your PC: your own commands (skills), what Claude remembers per
 project, every chat, project notes, settings and caches. They live in many hidden folders with long, coded names.
@@ -46,7 +52,7 @@ project, every chat, project notes, settings and caches. They live in many hidde
 
 ## ✨ Features
 
-#### 🔎 See and find
+### 🔎 See and find
 - **Everything in one place**, sorted by kind: commands, memory, chats, projects & settings, other files.
 - **Search** through commands, memory, chats and notes at once; name matches and your own commands come first.
 - **Chats** read as a conversation, with the names you know from the Claude app. Open chats come first, per project;
@@ -54,24 +60,23 @@ project, every chat, project notes, settings and caches. They live in many hidde
 - **Plain names** for Claude's technical folders ("Undo history" for `file-history`), with the real name under it.
 - **Space used** per kind, and the biggest items.
 - **Leftovers**: chats and memory of project folders that no longer exist.
-
 - **21 languages**: English, Swedish, German, French, Spanish, Portuguese (Brazil), Italian, Polish, Turkish,
   Indonesian, Vietnamese, Russian, Ukrainian, Hindi, Bengali, Thai, Chinese (simplified), Japanese, Korean, Arabic and
   Persian. Only the program is translated; your files stay as they are.
 
-#### ✏️ Change safely
+### ✏️ Change safely
 - **View only** at first. Editing is turned on per kind, in Settings.
 - **A copy before every change**, a before/after view, and one click to bring an older copy back.
 - **Delete** moves files to the Windows Recycle Bin.
 
-#### 📦 Move and back up
+### 📦 Move and back up
 - **Export** what you tick into one zip file. You choose where in the Windows Save window. Chats can also be added as
   readable pages for any browser.
 - **Import** that zip on this PC or a new one: files go back where Claude expects them. You see everything first, with
   how many are new, different or the same as yours. A file that is already there is only replaced when you tick it.
 - **Web memory**: open the zip from Claude's *Settings > Export memory* to read and search it.
 
-#### 🔒 Private by design
+### 🔒 Private by design
 - No internet, no account, no statistics, no update check.
 - Sign-in keys and secret files are never shown, searched or exported; account numbers are hidden.
 
@@ -123,7 +128,7 @@ shortcut in its folder. If the program is open, it is closed first. Claude's own
 4. On the other PC: **Export & import > Choose an export zip...**, check the list, tick what to bring in, **Import**.
 5. To edit or delete: **Settings**, set that kind to **Manage**.
 
-## How it works
+## 🧩 How it works
 
 <p align="center"><img src="docs/images/how-it-works.svg" width="760" alt="Claude's files on this PC are read by Data Manager for Claude, which shows them in your browser window on the address 127.0.0.1 with a secret key"></p>
 
@@ -157,7 +162,7 @@ Settings are kept in one file. In Setup you choose where:
 
 The full list, and how to report a security problem privately, is in [SECURITY.md](SECURITY.md).
 
-## Requirements
+## 💻 Requirements
 
 - Windows 10 or 11, 64-bit.
 - Claude Code and/or the Claude desktop app (it shows what they saved; without them there is little to see).
@@ -198,13 +203,32 @@ open that zip in **Export & import > Web memory** to read and search it.
 No. It is an independent, free program. "Claude" is used only to say which files it works with.
 </details>
 
-## Feedback
+## 💬 Feedback
 
 Found a problem or have an idea? Use the [forms on the Issues page](https://github.com/ProNet-GH/DataManagerForClaude/issues/new/choose).
 Please don't put private names, chats or keys in a public issue. Security problems:
 [report them privately](https://github.com/ProNet-GH/DataManagerForClaude/security/advisories/new).
 
-## Build it yourself
+## 🗂️ Project layout
+
+| Folder or file | What it holds |
+|---|---|
+| `program/` | The program itself (Go): reading, search, export, import, safety copies, and its tests |
+| `program/screens/` | The screens you see in the browser window |
+| `program/texts/` | Every text on screen, one file per language |
+| `setup/` | The setup and the uninstaller (C#) |
+| `tools/draw-icon/` | Draws the program icon |
+| `pictures/` | The program icon |
+| `docs/images/` | The pictures on this page |
+| `.github/` | The feedback forms and the download counter |
+| `build.bat` | Builds everything |
+| `VERSION` | The version number |
+
+What each code file does: [CONTRIBUTING.md](CONTRIBUTING.md#project-layout).
+
+## 🛠️ Build and publish
+
+### Build it yourself
 
 Needs Go 1.26 or newer and the C# compiler that comes with Windows (.NET Framework 4) or a .NET SDK.
 
@@ -217,7 +241,10 @@ cd DataManagerForClaude; .\build.bat
 ```
 
 The setup is written to `dist\` (or `..\DataManagerForClaude_installer` when that folder exists). Tests (made-up Claude files only): `go test ./program`.
-How the code is laid out: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### New versions
+Every version is listed on the [Releases page](https://github.com/ProNet-GH/DataManagerForClaude/releases). Only the newest one
+has files to download, with their SHA-256 in its notes.
 
 ## 📝 Changelog
 
