@@ -1,0 +1,33 @@
+# Counts how often the setup file was downloaded: in total and for the newest version.
+# The numbers live on the branch "download-counts"; the README badges read them there.
+name: Count downloads
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: count-downloads
+  cancel-in-progress: false
+
+jobs:
+  count:
+    if: github.repository == 'ProNet-GH/DataManagerForClaude' # runs only on the public page
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+          persist-credentials: false
+      - run: gh auth setup-git && python3 .github/count_downloads.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SETUP_FILE: DataManagerForClaudeSetup.exe # exact name of the setup file
+          OWNER_ID: ${{ github.repository_owner_id }}
